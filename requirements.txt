@@ -1,0 +1,7 @@
+pyspark[connect]==4.0.1
+pandas==2.2.3
+pyarrow<21
+matplotlib
+requests
+mwparserfromhell
+pytest
